@@ -6,6 +6,10 @@ draft: false
 ---
 Here you will find copies of all our past newsletters.
 
+### 2026
+
+[December](dec2026)
+
 ### 2025
 
 [January](jan2025)

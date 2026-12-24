@@ -6,6 +6,10 @@ draft: false
 ---
 Here you will find copies of all our past newsletters.
 
+You can subscribe to future posts here:
+
+<iframe src="https://beesandgreens.substack.com/embed" width="480" height="120"frameborder="0" scrolling="no"></iframe>
+
 ### 2026
 
 [December](dec2026)
